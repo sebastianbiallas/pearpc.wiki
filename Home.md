@@ -1,0 +1,7 @@
+# Welcome to the PearPC wiki!
+PearPC is an architecture-independent PowerPC platform emulator capable of running most PowerPC operating systems.
+
+## Documentations
+* Features (TODO)
+* Limits (TODO)
+* Plans (TODO)
