@@ -17,3 +17,15 @@ After installing type following commands
 make
 ```
 If no error occurs you will get **ppc** binary in src directory 
+
+## Compiling on OS X
+### On El Capitan 10.11
+
+If you haven't already, install [XQuartz](http://www.xquartz.org).
+
+In Terminal, run the following commands:
+```
+./autogen.sh
+./configure
+make
+```
