@@ -1,6 +1,6 @@
 ## Compiling on Linux
 ### On Ubuntu based system
-At first you will need GCC and G++ compiler you will need also build-essential and Autoconf Automake
+At first you will need GCC and G++ compiler you will need also build-essential and Autoconf Automake and libxext-dev if needed.
 ```
 sudo apt-get install gcc g++
 sudo apt-get install autoconf automake
