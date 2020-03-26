@@ -6,7 +6,6 @@ sudo apt-get install gcc g++
 sudo apt-get install autoconf automake
 sudo apt-get install build-essential
 sudo apt-get install libxext-dev
-
 ```
 Install Lex and Yacc
 
