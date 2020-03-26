@@ -5,6 +5,8 @@ At first you will need GCC and G++ compiler you will need also build-essential a
 sudo apt-get install gcc g++
 sudo apt-get install autoconf automake
 sudo apt-get install build-essential
+sudo apt-get install libxext-dev
+
 ```
 Install Lex and Yacc
 
