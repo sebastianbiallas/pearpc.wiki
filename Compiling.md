@@ -1,17 +1,10 @@
 ## Compiling on Linux
-### On Ubuntu based system
-At first you will need GCC and G++ compiler you will need also build-essential and Autoconf Automake and libxext-dev if needed.
+### On Ubuntu-based system
+Use the following command to install the needed prerequisites for compiling:
 ```
-sudo apt-get install gcc g++
-sudo apt-get install autoconf automake
-sudo apt-get install build-essential
-sudo apt-get install libxext-dev
+sudo apt-get install gcc g++ autoconf automake build-essential libxext-dev byacc flex -y
 ```
-Install Lex and Yacc
-
-`sudo apt-get install byacc flex`
-
-After installing type following commands 
+After installing type the following commands:
 ```
 ./autogen.sh
 ./configure
